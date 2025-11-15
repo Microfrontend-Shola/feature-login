@@ -6,7 +6,6 @@ import "./index.css";
 
 
 const isLocalMode=import.meta.env.VITE_IS_LOCAL_MODE=='true'
-console.log(isLocalMode)
 let lifecycles;
 
 

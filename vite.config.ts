@@ -5,7 +5,6 @@ import reactRefresh from "@vitejs/plugin-react-refresh";
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [reactRefresh(),tailwindcss(),dynamicImport()],
-  base: "http://localhost:9991/",
   build: {
     rollupOptions: {
       input: "src/main.tsx",
